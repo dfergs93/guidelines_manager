@@ -30,6 +30,10 @@ theme:
 plugins:
   - search
   - awesome-pages
+  # Pages rebuilt on dfergs93.github.io (stage 3) redirect there.
+  - redirects:
+      redirect_maps:
+        'pulmonary/fleischner.md': 'https://dfergs93.github.io/guidelines/fleischner/'
   - git-revision-date-localized:
       enable_creation_date: false
       fallback_to_build_date: true

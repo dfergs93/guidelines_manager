@@ -26,7 +26,7 @@ hide:
     **Fleischner Society 2017**
     Incidental pulmonary nodules
 
-    [:octicons-arrow-right-24: View](pulmonary/fleischner.md)
+    [:octicons-arrow-right-24: View](https://dfergs93.github.io/guidelines/fleischner/)
 
     **LUNG-RADS v1.1**
     Lung cancer screening
@@ -86,7 +86,7 @@ hide:
 | :material-pill: Adrenal | **Adrenal Nodule ACR 2017** | Incidental Adrenal Nodule Management | [View](adrenal/adrenal_nodule_acr_2017.md) |
 | :material-gender-male: Genitourinary | **PI-RADS v2.1** | Prostate mpMRI Reporting | [View](genitourinary/pi_rads.md) |
 | :material-gender-male: Genitourinary | **Bosniak v2019** | Renal Cystic Mass Classification | [View](genitourinary/bosniak.md) |
-| :material-lungs: Pulmonary | **Fleischner Society 2017** | Incidental Pulmonary Nodules | [View](pulmonary/fleischner.md) |
+| :material-lungs: Pulmonary | **Fleischner Society 2017** | Incidental Pulmonary Nodules | [View](https://dfergs93.github.io/guidelines/fleischner/) |
 | :material-lungs: Pulmonary | **LUNG-RADS v1.1** | Lung Cancer Screening | [View](pulmonary/lung_rads.md) |
 | :material-hospital: Breast | **BI-RADS 5th ed. (2013)** | Breast Imaging Reporting & Data System | [View](breast/bi_rads.md) |
 | :material-bow-tie: Thyroid | **ACR TI-RADS** | Thyroid Nodule Management | [View](thyroid/tirads.md) |

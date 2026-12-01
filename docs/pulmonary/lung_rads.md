@@ -274,7 +274,7 @@ Reserved for incidental CTs in patients with known cancer.
 - [National Lung Screening Trial (NLST) Results](https://www.nejm.org/doi/full/10.1056/NEJMoa1102873)
 
 ### Related Guidelines
-- [Fleischner Society 2017](fleischner.md) - For incidental nodules
+- [Fleischner Society 2017](https://dfergs93.github.io/guidelines/fleischner/) - For incidental nodules
 - [NCCN Lung Cancer Screening Guidelines](https://www.nccn.org/)
 
 ---

@@ -1,6 +1,6 @@
 nav:
     - Home: index.md
-    - Fleischner: pulmonary/fleischner
+    - Fleischner: https://dfergs93.github.io/guidelines/fleischner/
     - Lung-RADS: pulmonary/lung_rads
     - Bosniak: genitourinary/bosniak
     - LI-RADS: hepatobiliary/li_rads
