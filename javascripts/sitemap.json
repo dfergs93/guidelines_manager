@@ -1,16 +1,5 @@
 [
   {
-    "slug": "adrenal-nodule-acr-2017",
-    "keywords": [
-      "Adrenal Nodule (ACR 2017)",
-      "Adrenal",
-      "Nodule",
-      "(ACR",
-      "2017)"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/adrenal/adrenal_nodule_acr_2017/"
-  },
-  {
     "slug": "bi-rads",
     "keywords": [
       "ACR BI-RADS",
@@ -58,20 +47,6 @@
     "url": "https://dfergs93.github.io/guidelines_manager/contrast/contrast_safety/"
   },
   {
-    "slug": "bosniak",
-    "keywords": [
-      "Bosniak Renal Cyst Classification",
-      "Bosniak Classification of Renal Cystic Masses",
-      "Bosniak",
-      "Renal",
-      "Cyst",
-      "Classification",
-      "Cystic",
-      "Masses"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/genitourinary/bosniak/"
-  },
-  {
     "slug": "pi-rads",
     "keywords": [
       "PI-RADS v2.1",
@@ -85,28 +60,6 @@
       "System"
     ],
     "url": "https://dfergs93.github.io/guidelines_manager/genitourinary/pi_rads/"
-  },
-  {
-    "slug": "renal-lesion-acr-2017",
-    "keywords": [
-      "Renal Lesion 2017",
-      "Renal",
-      "Lesion",
-      "2017"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/genitourinary/renal_lesion_acr_2017/"
-  },
-  {
-    "slug": "renal-mass-car-2019",
-    "keywords": [
-      "Incidental Renal Mass CAR 2019",
-      "Incidental",
-      "Renal",
-      "Mass",
-      "CAR",
-      "2019"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/genitourinary/renal_mass_car_2019/"
   },
   {
     "slug": "o-rads",
@@ -150,22 +103,6 @@
       "2020"
     ],
     "url": "https://dfergs93.github.io/guidelines_manager/hepatobiliary/hepatobiliary_lesions_car_2020/"
-  },
-  {
-    "slug": "li-rads",
-    "keywords": [
-      "LI-RADS v2018",
-      "LI-RADS \u2014 Liver Imaging Reporting and Data System",
-      "RADS",
-      "v2018",
-      "Liver",
-      "Imaging",
-      "Reporting",
-      "and",
-      "Data",
-      "System"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/hepatobiliary/li_rads/"
   },
   {
     "slug": "msk-findings-car-2023",
