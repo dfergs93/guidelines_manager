@@ -1,7 +1,7 @@
 nav:
     - Home: index.md
     - Fleischner: https://dfergs93.github.io/guidelines/fleischner/
-    - Lung-RADS: https://dfergs93.github.io/guidelines/lung-rads/
+    - Lung-RADS: pulmonary/lung_rads
     - Bosniak: https://dfergs93.github.io/guidelines/bosniak/
     - LI-RADS: https://dfergs93.github.io/guidelines/li-rads/
     - PI-RADS: genitourinary/pi_rads

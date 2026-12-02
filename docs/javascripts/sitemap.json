@@ -164,6 +164,21 @@
     "url": "https://dfergs93.github.io/guidelines_manager/pancreatic/pancreatic_cysts_car_2021/"
   },
   {
+    "slug": "lung-rads",
+    "keywords": [
+      "Lung-RADS v1.1",
+      "Lung-RADS\u2122 v1.1 - Lung Cancer Screening Reporting",
+      "Lung",
+      "RADS",
+      "v1.1",
+      "RADS\u2122",
+      "Cancer",
+      "Screening",
+      "Reporting"
+    ],
+    "url": "https://dfergs93.github.io/guidelines_manager/pulmonary/lung_rads/"
+  },
+  {
     "slug": "splenic-lesions-car-2025",
     "keywords": [
       "Incidental Splenic Lesions CAR 2025",

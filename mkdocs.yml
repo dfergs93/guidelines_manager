@@ -34,7 +34,6 @@ plugins:
   - redirects:
       redirect_maps:
         'pulmonary/fleischner.md': 'https://dfergs93.github.io/guidelines/fleischner/'
-        'pulmonary/lung_rads.md': 'https://dfergs93.github.io/guidelines/lung-rads/'
         'hepatobiliary/li_rads.md': 'https://dfergs93.github.io/guidelines/li-rads/'
         'adrenal/adrenal_nodule_acr_2017.md': 'https://dfergs93.github.io/guidelines/adrenal/'
         'genitourinary/bosniak.md': 'https://dfergs93.github.io/guidelines/bosniak/'
