@@ -40,7 +40,7 @@ hide:
     **PI-RADS v2.1**
     Prostate MRI reporting
 
-    [:octicons-arrow-right-24: View](genitourinary/pi_rads.md)
+    [:octicons-arrow-right-24: View](https://dfergs93.github.io/guidelines/pi-rads/)
 
     **Bosniak v2019**
     Renal cystic mass classification
@@ -63,7 +63,7 @@ hide:
     **ACR TI-RADS**
     Ultrasound & biopsy criteria
 
-    [:octicons-arrow-right-24: View](thyroid/tirads.md)
+    [:octicons-arrow-right-24: View](https://dfergs93.github.io/guidelines/ti-rads/)
 
 -   :material-shield-check: **Contrast Safety**
 
@@ -84,12 +84,12 @@ hide:
 |----------|-----------|-------|------|
 | :material-stomach: Hepatobiliary | **LI-RADS CT/MRI v2018** | Liver Imaging & HCC | [View](https://dfergs93.github.io/guidelines/li-rads/) |
 | :material-pill: Adrenal | **Adrenal Nodule ACR 2017** | Incidental Adrenal Nodule Management | [View](https://dfergs93.github.io/guidelines/adrenal/) |
-| :material-gender-male: Genitourinary | **PI-RADS v2.1** | Prostate mpMRI Reporting | [View](genitourinary/pi_rads.md) |
+| :material-gender-male: Genitourinary | **PI-RADS v2.1** | Prostate mpMRI Reporting | [View](https://dfergs93.github.io/guidelines/pi-rads/) |
 | :material-gender-male: Genitourinary | **Bosniak v2019** | Renal Cystic Mass Classification | [View](https://dfergs93.github.io/guidelines/bosniak/) |
 | :material-lungs: Pulmonary | **Fleischner Society 2017** | Incidental Pulmonary Nodules | [View](https://dfergs93.github.io/guidelines/fleischner/) |
 | :material-lungs: Pulmonary | **LUNG-RADS v1.1** | Lung Cancer Screening | [View](pulmonary/lung_rads.md) |
 | :material-hospital: Breast | **BI-RADS 5th ed. (2013)** | Breast Imaging Reporting & Data System | [View](breast/bi_rads.md) |
-| :material-bow-tie: Thyroid | **ACR TI-RADS** | Thyroid Nodule Management | [View](thyroid/tirads.md) |
+| :material-bow-tie: Thyroid | **ACR TI-RADS** | Thyroid Nodule Management | [View](https://dfergs93.github.io/guidelines/ti-rads/) |
 | :material-shield-check: Contrast Safety | **Contrast safety** | Iodinated & Gadolinium Contrast Agents | [View](contrast/contrast_safety.md) |
 
 

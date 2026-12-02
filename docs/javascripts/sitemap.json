@@ -47,21 +47,6 @@
     "url": "https://dfergs93.github.io/guidelines_manager/contrast/contrast_safety/"
   },
   {
-    "slug": "pi-rads",
-    "keywords": [
-      "PI-RADS v2.1",
-      "PI-RADS v2.1 \u2014 Prostate MRI Reporting & Data System",
-      "RADS",
-      "v2.1",
-      "Prostate",
-      "MRI",
-      "Reporting",
-      "Data",
-      "System"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/genitourinary/pi_rads/"
-  },
-  {
     "slug": "o-rads",
     "keywords": [
       "O-RADS",
@@ -189,23 +174,5 @@
       "2025"
     ],
     "url": "https://dfergs93.github.io/guidelines_manager/spleen/splenic_lesions_car_2025/"
-  },
-  {
-    "slug": "tirads",
-    "keywords": [
-      "TIRADS Guidelines",
-      "ACR TI-RADS: Thyroid Imaging Reporting and Data System",
-      "TIRADS",
-      "Guidelines",
-      "ACR",
-      "RADS:",
-      "Thyroid",
-      "Imaging",
-      "Reporting",
-      "and",
-      "Data",
-      "System"
-    ],
-    "url": "https://dfergs93.github.io/guidelines_manager/thyroid/tirads/"
   }
 ]

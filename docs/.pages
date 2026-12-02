@@ -4,6 +4,6 @@ nav:
     - Lung-RADS: pulmonary/lung_rads
     - Bosniak: https://dfergs93.github.io/guidelines/bosniak/
     - LI-RADS: https://dfergs93.github.io/guidelines/li-rads/
-    - PI-RADS: genitourinary/pi_rads
-    - TIRADS: thyroid/tirads
+    - PI-RADS: https://dfergs93.github.io/guidelines/pi-rads/
+    - TIRADS: https://dfergs93.github.io/guidelines/ti-rads/
     - BI-RADS: breast/bi_rads

@@ -39,6 +39,8 @@ plugins:
         'genitourinary/bosniak.md': 'https://dfergs93.github.io/guidelines/bosniak/'
         'genitourinary/renal_mass_car_2019.md': 'https://dfergs93.github.io/guidelines/renal-mass/'
         'genitourinary/renal_lesion_acr_2017.md': 'https://dfergs93.github.io/guidelines/renal-mass/'
+        'genitourinary/pi_rads.md': 'https://dfergs93.github.io/guidelines/pi-rads/'
+        'thyroid/tirads.md': 'https://dfergs93.github.io/guidelines/ti-rads/'
   - git-revision-date-localized:
       enable_creation_date: false
       fallback_to_build_date: true
