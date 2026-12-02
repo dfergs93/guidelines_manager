@@ -34,6 +34,12 @@ plugins:
   - redirects:
       redirect_maps:
         'pulmonary/fleischner.md': 'https://dfergs93.github.io/guidelines/fleischner/'
+        'pulmonary/lung_rads.md': 'https://dfergs93.github.io/guidelines/lung-rads/'
+        'hepatobiliary/li_rads.md': 'https://dfergs93.github.io/guidelines/li-rads/'
+        'adrenal/adrenal_nodule_acr_2017.md': 'https://dfergs93.github.io/guidelines/adrenal/'
+        'genitourinary/bosniak.md': 'https://dfergs93.github.io/guidelines/bosniak/'
+        'genitourinary/renal_mass_car_2019.md': 'https://dfergs93.github.io/guidelines/renal-mass/'
+        'genitourinary/renal_lesion_acr_2017.md': 'https://dfergs93.github.io/guidelines/renal-mass/'
   - git-revision-date-localized:
       enable_creation_date: false
       fallback_to_build_date: true
