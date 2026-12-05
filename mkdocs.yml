@@ -42,6 +42,7 @@ plugins:
         'genitourinary/pi_rads.md': 'https://dfergs93.github.io/guidelines/pi-rads/'
         'thyroid/tirads.md': 'https://dfergs93.github.io/guidelines/ti-rads/'
         'gynecologic/o_rads.md': 'https://dfergs93.github.io/guidelines/o-rads/'
+        'cardiovascular/thoracic_aortic_aneurysm.md': 'https://dfergs93.github.io/guidelines/thoracic-aortic-aneurysm/'
   - git-revision-date-localized:
       enable_creation_date: false
       fallback_to_build_date: true
